@@ -7,9 +7,9 @@ New plugins based on Student plugin. Student plugin is part of core PyCharm educ
 2. Open IntelliJ IDEA
 3. Menu IntelliJ IDEA > Preferences > Plugins : Install Python plugin from Jet Brains repository.
 4. Menu IntelliJ IDEA > Preferences > Plugins : Install plugin from disk... 
-* student­2.0.5.jar
-* Edu­IntelliJ­2.0.5.jar
-* stepic­union.zip
+   1) student­2.0.5.jar
+   2) Edu­IntelliJ­2.0.5.jar
+   3) stepic­union.zip
 5. Restart IDEA and close all projects
 6. Menu IntelliJ IDEA > Other settings > Stepik : Authorise at stepik.org
 7. Setup Python SDK
