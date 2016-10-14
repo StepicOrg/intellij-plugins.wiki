@@ -14,3 +14,6 @@ New plugins based on Student plugin. Student plugin is part of core PyCharm educ
 6. Menu IntelliJ IDEA > Other settings > Stepik : Authorise at stepik.org
 7. Setup Python SDK
 8. Create "Stepik union" project
+
+# For new developers
+1. [Pull Request rules](https://github.com/StepicOrg/intellij-plugins/wiki/Dev:-Pull-Requests )
