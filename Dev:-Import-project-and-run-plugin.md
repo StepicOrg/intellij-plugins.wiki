@@ -16,7 +16,7 @@
 ![runidea](https://cloud.githubusercontent.com/assets/10301297/19620884/7484aaf8-98b0-11e6-9852-f480e6351785.png)
 ### 2. OK и далее настройте идею (Этот шаг для первого запуска)
 ![complete](https://cloud.githubusercontent.com/assets/10301297/19620911/d9851bd6-98b0-11e6-9ffa-32dcdaccc3b1.png)
-### 3. Установите плагин "Educational plugin core" (Этот шаг для первого запуска)
+### 3. Установите плагин "Educational plugin core" и "Python Community Edition" (Этот шаг для первого запуска)
 ![complete](https://cloud.githubusercontent.com/assets/10301297/19620940/6e082c1c-98b1-11e6-955b-ff932b6364e5.png)
 ### 4. Перезапустите IDEA
 
