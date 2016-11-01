@@ -13,7 +13,7 @@ Stepik Union - плагин разработанный для удобного �
 4. Перезапустите IntelliJ IDEA.<br>
 
 ## Настройка
-0. Настройте Python SDK, если вы устанавливали Python плагин<br>
+0. [Настройте Python SDK](https://github.com/StepicOrg/intellij-plugins/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-python-sdk), если вы устанавливали Python плагин<br>
 1. Откройте `Default settings | Other Settings | Stepik `, и авторизуйтесь в этом окне 
 
 
