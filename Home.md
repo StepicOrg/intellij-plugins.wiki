@@ -5,7 +5,7 @@ Stepik Union - плагин для IntelliJ IDEA разработанный дл
 
 На данный момент плагин поддерживает задачки по Java и Pyhon, но не поддерживает адаптивные курсы.
 
-[Особенности](https://github.com/StepicOrg/intellij-plugins/wiki/Home/_edit#%D0%9E%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
+[Особенности](https://github.com/StepicOrg/intellij-plugins/wiki#%D0%9E%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
 ## Установка
 1. В настройках IntelliJ IDEA откройте просмотр репозиторииев.<br>
 `Default settings | Plugins > Browse repositories...` <br>
