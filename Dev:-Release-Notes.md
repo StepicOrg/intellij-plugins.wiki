@@ -1,6 +1,9 @@
 ## ver0.5 (unreleased, planned to 2016-11-08)
 :construction_worker:
 
+## ver0.4.4 (2016-11-1, unplanned)
+[IDEA-74](https://github.com/StepicOrg/intellij-plugins/pull/32) hotfix: Приходилось авторизироваться дважды 
+
 ## ver0.4.3 (2016-10-27)
 [IDEA-57](https://github.com/StepicOrg/intellij-plugins/pull/18) Добавлено отображение имён секций в Navigation bar<br>
 [IDEA-21](https://github.com/StepicOrg/intellij-plugins/pull/20) Кнопка Reset Task снова работает<br>
