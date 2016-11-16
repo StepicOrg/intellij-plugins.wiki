@@ -1,10 +1,16 @@
-## ver0.5 (unreleased, planned to 2016-11-08)
+## R-0.6 (unreleased, planned to 2016-11-25)
 :construction_worker:
 
-## ver0.4.4 (2016-11-1, unplanned)
+## R-0.5 (2016-11-16)
+[PR-36](https://github.com/StepicOrg/intellij-plugins/pull/36) Sandbox модуль создаётся по умолчанию<br>
+[PR-35](https://github.com/StepicOrg/intellij-plugins/pull/35) Исправлен баг в отображении списка курсов<br>
+[PR-34](https://github.com/StepicOrg/intellij-plugins/pull/34) Безопасное переименование и перемещение файлов курса<br>
+[PR-30](https://github.com/StepicOrg/intellij-plugins/pull/30) Добавлена поддержка секций в Ядро<br>
+
+## R-0.4.4 (2016-11-1, unplanned)
 [IDEA-74](https://github.com/StepicOrg/intellij-plugins/pull/32) hotfix: Приходилось авторизироваться дважды 
 
-## ver0.4.3 (2016-10-27)
+## R-0.4.3 (2016-10-27)
 [IDEA-57](https://github.com/StepicOrg/intellij-plugins/pull/18) Добавлено отображение имён секций в Navigation bar<br>
 [IDEA-21](https://github.com/StepicOrg/intellij-plugins/pull/20) Кнопка Reset Task снова работает<br>
 [IDEA-32](https://github.com/StepicOrg/intellij-plugins/pull/22) Иконки статуса степа обновляются сразу же<br>
