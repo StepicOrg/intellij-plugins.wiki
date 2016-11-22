@@ -26,10 +26,12 @@
 1. [Управляющие комментарии](https://github.com/StepicOrg/intellij-plugins/wiki/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D1%8E%D1%89%D0%B8%D0%B5-%D0%BA%D0%BE%D0%BC%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B8)
 
 ## For new developers
-1. About the Stepik API
+1. About the Stepik API:
    * General API points https://stepik.org/api/docs/
    * Stepik API [on GitHub](https://github.com/StepicOrg/Stepik-API)
    * Stepik API [doc [Rus]](https://docs.google.com/document/d/1PIToDEI_ESD4rMU2HIIXrzMdAO-9Os5qLm1ZRwaXjao/edit?usp=sharing)
 2. [Pull Request rules](https://github.com/StepicOrg/intellij-plugins/wiki/Dev:-Pull-Requests)
-3. IntelliJ Platform SDK [Documentation](http://www.jetbrains.org/intellij/sdk/docs/index.html)
-4. IntelliJ IDEA [forum](https://intellij-support.jetbrains.com/hc/en-us/community/topics/200366979): Open API and Plugin Development 
+3. About JetBrains products:
+   * IntelliJ Platform SDK [Documentation](http://www.jetbrains.org/intellij/sdk/docs/index.html)
+   * IDEA plugins [code samples](https://github.com/JetBrains/intellij-sdk-docs/tree/master/code_samples)
+   * [forum](https://intellij-support.jetbrains.com/hc/en-us/community/topics/200366979): Open API and Plugin Development 
