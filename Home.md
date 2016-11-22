@@ -30,4 +30,6 @@
    * General API points https://stepik.org/api/docs/
    * Stepik API [on GitHub](https://github.com/StepicOrg/Stepik-API)
    * Stepik API [doc [Rus]](https://docs.google.com/document/d/1PIToDEI_ESD4rMU2HIIXrzMdAO-9Os5qLm1ZRwaXjao/edit?usp=sharing)
-2. [Pull Request rules](https://github.com/StepicOrg/intellij-plugins/wiki/Dev:-Pull-Requests )
+2. [Pull Request rules](https://github.com/StepicOrg/intellij-plugins/wiki/Dev:-Pull-Requests)
+3. IntelliJ Platform SDK [Documentation](http://www.jetbrains.org/intellij/sdk/docs/index.html)
+4. IntelliJ IDEA [forum](https://intellij-support.jetbrains.com/hc/en-us/community/topics/200366979): Open API and Plugin Development 
