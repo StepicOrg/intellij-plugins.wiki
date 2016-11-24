@@ -1,5 +1,17 @@
-## R-0.6 (unreleased, planned to 2016-11-25)
+## R-0.7 (unreleased, planned to 2016-12-08)
 :construction_worker:
+
+## R-0.6 (2016-11-24)
+[PR-37](https://github.com/StepicOrg/intellij-plugins/pull/37):<br>
+Теперь текст задачи отображается для всех файлов в степе<br>
+Если не открыта ни одна задача, то действие Next/Prev task открывает первую/последнюю задачу<br>
+Исправлено сворачивание узлов в дереве проекта <br>
+Доработано отображение действий<br>
+Добавлено отображение подклассов в дереве проекта<br>
+Рефакторинг утилитных классов<br>
+[PR-38](https://github.com/StepicOrg/intellij-plugins/pull/38) Исправлена NPE при миграции на 4-ю версию StudyTaskManager-a<br>
+[PR-39](https://github.com/StepicOrg/intellij-plugins/pull/39) Убрана зависимость от Edu Core<br>
+[PR-40](https://github.com/StepicOrg/intellij-plugins/pull/40) Исправлена IAE при создании проекта<br>
 
 ## R-0.5 (2016-11-16)
 [PR-36](https://github.com/StepicOrg/intellij-plugins/pull/36) Sandbox модуль создаётся по умолчанию<br>
