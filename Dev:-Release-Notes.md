@@ -1,7 +1,20 @@
 В нечётные недели по средам [feature freeze](https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BC%D0%BE%D1%80%D0%B0%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_(%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5)), по четвергам релизы.
 
-## R-0.7 (unreleased, planned to 2016-12-08)
+## R-0.8 (unreleased, planned to 2016-12-22)
 :construction_worker:
+
+## R-0.7 (2016-12-08)
+[PR-41](https://github.com/StepicOrg/intellij-plugins/pull/41) Удалены неиспользуемые классы<br>
+[PR-43](https://github.com/StepicOrg/intellij-plugins/pull/43):<br>
+Отображение правильных ограничений по времени/памяти<br>
+Переработано хранение языков задачи<br>
+Упрощён кеш курса<br>
+[PR-44](https://github.com/StepicOrg/intellij-plugins/pull/44):<br>
+**The Gradle plugin group 0.1** (GPG) -<br> группа плагинов на основе [gradle-intellij-plugin](https://github.com/JetBrains/gradle-intellij-plugin) для запуска и отладки Stepik плагина на разных IDE.<br>
+GPG: поддержка IntelliJ IDEA и PyCharm.<br>
+[PR-45](https://github.com/StepicOrg/intellij-plugins/pull/45)
+GPG: поддержка CLion и .tar.gz архивов
+
 
 ## R-0.6 (2016-11-24)
 [PR-37](https://github.com/StepicOrg/intellij-plugins/pull/37):<br>
