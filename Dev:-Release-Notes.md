@@ -1,4 +1,4 @@
-## R-0.8 (2016-12-27)
+## R-0.8 (2016-12-27) :tada: :cake:
 [PR-46] (https://github.com/StepicOrg/intellij-plugins/pull/46)
 Добавлена совместимость NavBar и Project Tree View c PyCharm<br>
 [PR-48] (https://github.com/StepicOrg/intellij-plugins/pull/48)
