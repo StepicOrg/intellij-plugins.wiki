@@ -1,7 +1,27 @@
-В нечётные недели по средам [feature freeze](https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BC%D0%BE%D1%80%D0%B0%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_(%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B5_%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D0%B5)), по четвергам релизы.
+## R-0.8 (2016-12-27)
+[PR-46] (https://github.com/StepicOrg/intellij-plugins/pull/46)
+Добавлена совместимость NavBar и Project Tree View c PyCharm<br>
+[PR-48] (https://github.com/StepicOrg/intellij-plugins/pull/48)
+Выбор решения при загрузке решений с платформы<br>
+[PR-48] (https://github.com/StepicOrg/intellij-plugins/pull/48)
+После загрузки решения устанавливается статус задачи<br>
+[PR-50] (https://github.com/StepicOrg/intellij-plugins/pull/50) Валидатор создания курсов в IDEA<br>
+[PR-51] (https://github.com/StepicOrg/intellij-plugins/pull/51):<br>
+В PyChram можно создавать Stepik проект<br>
+Добавлен Progress Bar при создании курса<br>
+Рефакторинг создания курса<br>
+[PR-52] (https://github.com/StepicOrg/intellij-plugins/pull/52):<br>
+Зафиксирован список курсов<br>
+Добавлен валидатор при создании курса в PyCharm<br>
+Изменено имя модуля<br>
+[PR-53](https://github.com/StepicOrg/intellij-plugins/pull/53) Новые иконки<br>
+[PR-54](https://github.com/StepicOrg/intellij-plugins/pull/54):<br>
+Удалено поле **index** из подклассов StudyItem<br>
+Нарушена совместимость, сброшены миграции<br>
+Task переименован в Step<br>
+Рефакторинг<br>
 
-## R-0.8 (unreleased, planned to 2016-12-22)
-:construction_worker:
+
 
 ## R-0.7 (2016-12-08)
 [PR-41](https://github.com/StepicOrg/intellij-plugins/pull/41) Удалены неиспользуемые классы<br>
