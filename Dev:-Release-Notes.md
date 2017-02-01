@@ -1,3 +1,41 @@
+## R-0.10 (planed to 2016-02-02)
+:construction_worker_man: <br>
+[PR-57](https://github.com/StepicOrg/intellij-plugins/pull/57) Refactoring problems<br>
+[PR-58](https://github.com/StepicOrg/intellij-plugins/pull/58) 
+"stepik_study_project.xml" создается теперь только для stepik-проектов <br>
+[PR-59](https://github.com/StepicOrg/intellij-plugins/pull/59) 
+stepik-java-api: Решена проблема с кодировками в Windows<br>
+[PR-60](https://github.com/StepicOrg/intellij-plugins/pull/60) Автоматическое именование проекта<br>
+[PR-61](https://github.com/StepicOrg/intellij-plugins/pull/61) Отображение причины неудачной авторизации<br>
+[PR-62](https://github.com/StepicOrg/intellij-plugins/pull/62) Отображение прогресса проверки задания<br>
+[PR-63](https://github.com/StepicOrg/intellij-plugins/pull/63) Фильтрация и сортировка курсов в списке<br>
+[PR-64](https://github.com/StepicOrg/intellij-plugins/pull/64) 
+Добавлена поддержка всех языков программирования, доступных в курсе<br>
+[PR-65](https://github.com/StepicOrg/intellij-plugins/pull/65) Улучшен UI создания проекта<br>
+[PR-66](https://github.com/StepicOrg/intellij-plugins/pull/66) 
+Исправлено отображение таймера, выключены подсказки<br>
+[PR-67](https://github.com/StepicOrg/intellij-plugins/pull/67) 
+Refactoring SupportedLanguages, StudySerializationUtils<br>
+
+## R-0.9 (2016-01-19)
+[PR-56](https://github.com/StepicOrg/intellij-plugins/pull/56) 
+Refactoring SupportedLanguages<br>
+[PR-55](https://github.com/StepicOrg/intellij-plugins/pull/55):<br>
+Создан подпроект stepik-java-api<br>
+При открытии проекта обновляются все данные, но (пока что) не структура!<br>
+Корректная обработка отказа от авторизации<br>
+Данные пользователя хранятся в PasswordSafe<br>
+Id последнего пользователя сохраняется отдельно<br>
+Автоматическое обновление токенов<br>
+Переработан StepikProjectGenerator<br>
+Исправлен баг из-за которого запрашивался пароль при открытии/создании не stepik-проекта<br>
+рефакторинг projectWizard<br>
+GPG: Добавлены задачи (buildIdeaPlugin, buildPyCharmPlugin ...)упаковывающее плагин в zip архив (необходимо для публикации)<br>
+GPG: добавлен запуск IDEA Ultimate в песочнице
+Улучшено отображение диалога аутентификации
+
+
+
 ## R-0.8 (2016-12-27) :tada: :cake:
 [PR-46] (https://github.com/StepicOrg/intellij-plugins/pull/46)
 Добавлена совместимость NavBar и Project Tree View c PyCharm<br>
