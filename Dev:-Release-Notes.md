@@ -1,5 +1,7 @@
-## R-0.10 (planed to 2016-02-02)
+## R-0.11 (planned to 2016-02-23)
 :construction_worker_man: <br>
+
+## R-0.10 (2016-02-02)
 [PR-57](https://github.com/StepicOrg/intellij-plugins/pull/57) Refactoring problems<br>
 [PR-58](https://github.com/StepicOrg/intellij-plugins/pull/58) 
 "stepik_study_project.xml" создается теперь только для stepik-проектов <br>
