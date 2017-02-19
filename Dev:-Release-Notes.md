@@ -1,5 +1,25 @@
-## R-0.11 (planned to 2016-02-23)
-:construction_worker_man: <br>
+## R-0.12 (planned to 2016-03-09)👷 
+
+## R-0.11 (planned to 2016-02-23) ❄️ 
+[PR-77](https://github.com/StepicOrg/intellij-plugins/pull/77) Добавлена поддержка задач с выбором вариантов (Choice quiz).<br>
+[PR-76](https://github.com/StepicOrg/intellij-plugins/pull/76) Добавлена кнопка logout в настройки плагина и кнопка "Сменить пользователя" при создании проекта.<br>
+[PR-75](https://github.com/StepicOrg/intellij-plugins/pull/75) Исправлена проблема с кодировкой при отправке решений, содержащих кириллицу.<br>
+[PR-74](https://github.com/StepicOrg/intellij-plugins/pull/74) Создание отсутствующих директорий/файлов в проекте, в том числе песочницы.<br>
+Шаги/Уроки/Модули которые были удалены из курса, показываются зачеркнутыми.<br>
+Проект полностью восстанавливается, если в файле **.idea/stepik_study_project.xml** можно прочесть хотя бы **id** корневого элемента, номер версии файла и в целом файл валидный для данной версии **StepikProjectManager**, а так же корневая директория проекта, является модулем (iml).<br>
+[PR-73](https://github.com/StepicOrg/intellij-plugins/pull/73) Проект строится полностью, со всеми шагами.<br>
+Поддержка шагов с видео, с выбором качества и сохранением выбора между сессиями.<br>
+Поддержка шагов с текстовой теорией.<br>
+Для неподдерживаемых шагов показывается текст и ссылка на веб-версию.<br>
+Улучшено сворачивание узлов при переходе вперед/назад.<br>
+[PR-72](https://github.com/StepicOrg/intellij-plugins/pull/72) Теперь корнем проекта может быть узел любого класса (курс, модуль, урок, шаг).<br>
+Проекты-уроки именуются по-умолчанию: lesson\<id>[_\<index>].<br>
+Изменен алгоритм перехода вперед/назад, переход осуществляется по листьям дерева любого типа.<br>
+Заменен сериализатор XMLSerializer на XStream.<br>
+[PR-71](https://github.com/StepicOrg/intellij-plugins/pull/71) Восстановлен прогресс бар при создании проекта.<br>
+[PR-70](https://github.com/StepicOrg/intellij-plugins/pull/70) Добавлен прогресс бар при загрузке решения (кнопка "Download submission list").<br>
+[PR-69](https://github.com/StepicOrg/intellij-plugins/pull/69) Добавлены метрики на все Actions. Добавлен идентификатор проекта, идентификатор сессии. Идентификатор пользователя создавшего проект.<br>
+[PR-68](https://github.com/StepicOrg/intellij-plugins/pull/68) GPG: При отладке плагина не показывается окно Tips при запуске IDE и отсутствует запрос при закрытии IDE.<br>
 
 ## R-0.10 (2016-02-02)
 [PR-57](https://github.com/StepicOrg/intellij-plugins/pull/57) Refactoring problems<br>
