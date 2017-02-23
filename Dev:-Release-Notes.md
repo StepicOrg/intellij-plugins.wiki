@@ -1,6 +1,6 @@
 ## R-0.12 (planned to 2016-03-09)👷 
 
-## R-0.11 (planned to 2016-02-23) ❄️ 
+## R-0.11 (2016-02-23) ❄️ 
 [PR-77](https://github.com/StepicOrg/intellij-plugins/pull/77) Добавлена поддержка задач с выбором вариантов (Choice quiz).<br>
 [PR-76](https://github.com/StepicOrg/intellij-plugins/pull/76) Добавлена кнопка logout в настройки плагина и кнопка "Сменить пользователя" при создании проекта.<br>
 [PR-75](https://github.com/StepicOrg/intellij-plugins/pull/75) Исправлена проблема с кодировкой при отправке решений, содержащих кириллицу.<br>
