@@ -1,4 +1,6 @@
-## R-0.12 (planned to 2016-03-09)👷 
+## R-0.12 (2016-03-09)👷 
+Release Notes теперь будут в специально предназначенном для этого месте (смотри Code --> releases)
+![releases](https://cloud.githubusercontent.com/assets/10301297/23758459/744e1f32-051c-11e7-8df2-c5db28ca8986.png)
 
 ## R-0.11 (2016-02-23)
 [PR-77](https://github.com/StepicOrg/intellij-plugins/pull/77) Добавлена поддержка задач с выбором вариантов (Choice quiz).<br>
