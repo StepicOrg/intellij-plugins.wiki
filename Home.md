@@ -1,9 +1,7 @@
 # Stepik plugin for code challenges 
 
 **Stepik Union** - плагин для IntelliJ IDEA, разработанный для удобного прохождения курсов по программированию.
-В настоящее время плагин активно развивается, мы будем рады вашим [отзывам и предложениям](https://github.com/StepicOrg/intellij-plugins/wiki/%D0%9E%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F-%D1%81%D0%B2%D1%8F%D0%B7%D1%8C). 
-
-На данный момент плагин поддерживает задания по Java и Pyhon, но не поддерживает адаптивные курсы.
+В настоящее время плагин активно развивается, мы будем рады вашим [отзывам и предложениям](https://github.com/StepicOrg/intellij-plugins/wiki/%D0%9E%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F-%D1%81%D0%B2%D1%8F%D0%B7%D1%8C).
 
 ## Установка
 1. В настройках IntelliJ IDEA откройте просмотр репозиторииев.<br>
@@ -17,8 +15,8 @@
 1. Настройте [пользователя по умолчанию](https://github.com/StepicOrg/intellij-plugins/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8F-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E)
 
 ## Использование
-Создайте новый проект с типом модуля "Stepik Union".<br>
-Для отправки задач на платформу используйте кнопки расположенные в окне инструментов "Task Description" расположенном справа.<br>
+Создайте новый проект с типом модуля "Stepik".<br>
+Для отправки задач на платформу используйте кнопки расположенные в окне инструментов "Step Description" расположенном справа.<br>
 
 Подробнее [тут](https://github.com/StepicOrg/intellij-plugins/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5#%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5).
 
